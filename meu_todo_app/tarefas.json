@@ -1,0 +1,46 @@
+{
+    "felipe,": {
+        "texto": "",
+        "data": "26/02/2026 20:45",
+        "concluido": false,
+        "cor": [
+            0.95,
+            0.55,
+            0.2,
+            1
+        ]
+    },
+    "estudos": {
+        "texto": "",
+        "data": "26/02/2026 20:45",
+        "concluido": false,
+        "cor": [
+            0.95,
+            0.3,
+            0.4,
+            1
+        ]
+    },
+    "facilidades": {
+        "texto": "",
+        "data": "26/02/2026 20:46",
+        "concluido": false,
+        "cor": [
+            0.95,
+            0.3,
+            0.4,
+            1
+        ]
+    },
+    "tarefas": {
+        "texto": "",
+        "data": "26/02/2026 20:47",
+        "concluido": false,
+        "cor": [
+            0.2,
+            0.7,
+            0.8,
+            1
+        ]
+    }
+}
